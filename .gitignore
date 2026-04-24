@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+models/
+*.onnx
+data/
+
+# OS
+.DS_Store
+
+# Internal-only docs (LT draft / work-in-progress TODO)
+docs/LT.md
+docs/todo.md

@@ -1,0 +1,34 @@
+{
+	"name": "game-bot",
+	"version": "0.1.0",
+	"private": true,
+	"description": "Snapshot of a personal RAG Discord bot experiment. Published for reference only; not intended for reuse or deployment.",
+	"type": "module",
+	"license": "UNLICENSED",
+	"scripts": {
+		"build": "tsc",
+		"dev": "tsx watch src/bot/index.ts",
+		"bot": "tsx src/bot/index.ts",
+		"ingest": "tsx src/pipeline/ingest.cli.ts",
+		"lint": "biome lint .",
+		"format": "biome format --write .",
+		"check": "biome check --write .",
+		"test": "vitest run",
+		"test:watch": "vitest"
+	},
+	"dependencies": {
+		"@qdrant/js-client-rest": "^1.17.0",
+		"@types/node": "^25.6.0",
+		"cheerio": "^1.2.0",
+		"discord.js": "^14.26.2",
+		"dotenv": "^17.4.1",
+		"tsx": "^4.21.0",
+		"typescript": "^6.0.2",
+		"zod": "^4.3.6"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.4.12",
+		"@vitest/runner": "^4.1.4",
+		"vitest": "^4.1.4"
+	}
+}
